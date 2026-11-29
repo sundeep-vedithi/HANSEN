@@ -1,0 +1,408 @@
+{
+  "n_proteins": 1603,
+  "n_validated_present": 24,
+  "reconstruction_max_abs_difference": 0.0005000000000023874,
+  "binding_site_term": {
+    "n_equal_one": 1603,
+    "min": 1.0,
+    "max": 1.0,
+    "n_distinct": 1
+  },
+  "tractability_variable_part": {
+    "min": 0.2475,
+    "max": 0.55,
+    "n_distinct": 8
+  },
+  "constant_offset_on_published_scale": 29.5,
+  "published_weight_sum_of_varying_part": 0.7050000000000001,
+  "four_component_weights": {
+    "essentiality": 0.4965,
+    "annotation": 0.2837,
+    "model quality": 0.1418,
+    "tractability": 0.078
+  },
+  "four_component_weights_percent": {
+    "essentiality": 49.6,
+    "annotation": 28.4,
+    "model quality": 14.2,
+    "tractability": 7.8
+  },
+  "linear_transform_max_abs_difference": 0.0007092198581588605,
+  "spearman_published_vs_four_component": 0.9999999679540212,
+  "rank_order_identical": false,
+  "n_proteins_changing_rank": 46,
+  "tier_cut_points": {
+    "67": {
+      "exact_equivalent": 53.1915,
+      "n_at_or_above": 50,
+      "gap_low": 53.156,
+      "gap_high": 53.4034,
+      "rounded_cut_preserving_membership": 53.2
+    },
+    "61": {
+      "exact_equivalent": 44.6809,
+      "n_at_or_above": 175,
+      "gap_low": 44.6646,
+      "gap_high": 44.6944,
+      "rounded_cut_preserving_membership": 44.67
+    },
+    "50": {
+      "exact_equivalent": 29.078,
+      "n_at_or_above": 688,
+      "gap_low": 29.0696,
+      "gap_high": 29.0875,
+      "rounded_cut_preserving_membership": 29.07
+    }
+  },
+  "tier_counts_with_rounded_cuts": {
+    "high priority": 50,
+    "strong candidate": 125,
+    "moderate candidate": 513,
+    "exploratory": 915
+  },
+  "tier_counts_published": {
+    "high priority": 50,
+    "strong candidate": 125,
+    "moderate candidate": 513,
+    "exploratory": 915
+  },
+  "tier_membership_identical": true,
+  "recovery_published": {
+    "auroc": 0.8785,
+    "auprc": 0.1051,
+    "auprc_baseline": 0.015,
+    "depths": {
+      "50": {
+        "recovered": 5,
+        "of": 24,
+        "percent": 20.8,
+        "random_percent": 3.1,
+        "fold": 6.68,
+        "p": 0.0006548027837873531
+      },
+      "100": {
+        "recovered": 9,
+        "of": 24,
+        "percent": 37.5,
+        "random_percent": 6.2,
+        "fold": 6.01,
+        "p": 5.9873226950302815e-06
+      },
+      "200": {
+        "recovered": 15,
+        "of": 24,
+        "percent": 62.5,
+        "random_percent": 12.5,
+        "fold": 5.01,
+        "p": 7.951918508173401e-09
+      },
+      "400": {
+        "recovered": 22,
+        "of": 24,
+        "percent": 91.7,
+        "random_percent": 25.0,
+        "fold": 3.67,
+        "p": 5.748867498401398e-12
+      },
+      "806": {
+        "recovered": 23,
+        "of": 24,
+        "percent": 95.8,
+        "random_percent": 50.3,
+        "fold": 1.91,
+        "p": 1.4585740247598676e-06
+      }
+    }
+  },
+  "recovery_four_component": {
+    "auroc": 0.8785,
+    "auprc": 0.1051,
+    "auprc_baseline": 0.015,
+    "depths": {
+      "50": {
+        "recovered": 5,
+        "of": 24,
+        "percent": 20.8,
+        "random_percent": 3.1,
+        "fold": 6.68,
+        "p": 0.0006548027837873531
+      },
+      "100": {
+        "recovered": 9,
+        "of": 24,
+        "percent": 37.5,
+        "random_percent": 6.2,
+        "fold": 6.01,
+        "p": 5.9873226950302815e-06
+      },
+      "200": {
+        "recovered": 15,
+        "of": 24,
+        "percent": 62.5,
+        "random_percent": 12.5,
+        "fold": 5.01,
+        "p": 7.951918508173401e-09
+      },
+      "400": {
+        "recovered": 22,
+        "of": 24,
+        "percent": 91.7,
+        "random_percent": 25.0,
+        "fold": 3.67,
+        "p": 5.748867498401398e-12
+      },
+      "806": {
+        "recovered": 23,
+        "of": 24,
+        "percent": 95.8,
+        "random_percent": 50.3,
+        "fold": 1.91,
+        "p": 1.4585740247598676e-06
+      }
+    }
+  },
+  "ablation_auroc": {
+    "composite (four component)": 0.8785,
+    "essentiality alone": 0.7375,
+    "annotation alone": 0.8659,
+    "model quality alone": 0.6565,
+    "tractability alone": 0.6494
+  },
+  "auroc_composite_bootstrap_ci": [
+    0.8251,
+    0.9216
+  ],
+  "composite_minus_annotation": {
+    "point": 0.0126,
+    "ci": [
+      -0.0412,
+      0.0726
+    ],
+    "p_two_sided": 0.684,
+    "n_bootstrap": 10000
+  },
+  "annotation_depth": {
+    "mean_annotation_validated": 0.5727,
+    "mean_annotation_other": 0.232,
+    "n_with_ec_validated": 21,
+    "n_with_ec_total": 547,
+    "auroc_within_ec_annotated_subset": {
+      "n": 547,
+      "n_validated": 21,
+      "composite": 0.7541,
+      "annotation_only": 0.7224,
+      "essentiality_only": 0.6295
+    },
+    "auroc_composite_residual_of_annotation": 0.525
+  },
+  "weight_sensitivity": {
+    "n_simulations": 2000,
+    "concentration": "Dirichlet, concentration 50 times the chosen weights",
+    "auroc_median": 0.8776,
+    "auroc_2_5": 0.8625,
+    "auroc_97_5": 0.8854,
+    "spearman_median": 0.9961,
+    "spearman_2_5": 0.9828,
+    "top50_jaccard_median": 0.923,
+    "top50_jaccard_2_5": 0.695,
+    "equal_weights": {
+      "auroc": 0.8581,
+      "spearman_with_chosen": 0.9628,
+      "top50_jaccard": 0.695
+    }
+  },
+  "validated_targets": [
+    {
+      "ml": "ML0005",
+      "gene": "gyrB",
+      "published_score": 76.89,
+      "new_score": 67.22,
+      "rank": 3,
+      "tier": "High-priority"
+    },
+    {
+      "ml": "ML1891",
+      "gene": "rpoB",
+      "published_score": 76.32,
+      "new_score": 66.42,
+      "rank": 6,
+      "tier": "High-priority"
+    },
+    {
+      "ml": "ML0879",
+      "gene": "qcrB",
+      "published_score": 74.44,
+      "new_score": 63.75,
+      "rank": 12,
+      "tier": "High-priority"
+    },
+    {
+      "ml": "ML1514",
+      "gene": "thyX",
+      "published_score": 70.19,
+      "new_score": 57.71,
+      "rank": 32,
+      "tier": "High-priority"
+    },
+    {
+      "ml": "ML0106",
+      "gene": "embC",
+      "published_score": 67.69,
+      "new_score": 54.16,
+      "rank": 44,
+      "tier": "High-priority"
+    },
+    {
+      "ml": "ML1655",
+      "gene": "kasA",
+      "published_score": 65.52,
+      "new_score": 51.09,
+      "rank": 65,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML1519",
+      "gene": "thyA",
+      "published_score": 65.49,
+      "new_score": 51.05,
+      "rank": 68,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML0105",
+      "gene": "embA",
+      "published_score": 64.98,
+      "new_score": 50.33,
+      "rank": 76,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML1199",
+      "gene": "lspA",
+      "published_score": 64.1,
+      "new_score": 49.08,
+      "rank": 93,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML0911",
+      "gene": "mraY",
+      "published_score": 62.74,
+      "new_score": 47.15,
+      "rank": 129,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML1678",
+      "gene": "ddl",
+      "published_score": 62.65,
+      "new_score": 47.02,
+      "rank": 134,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML0224",
+      "gene": "folP1",
+      "published_score": 61.63,
+      "new_score": 45.58,
+      "rank": 157,
+      "tier": "Strong candidate"
+    },
+    {
+      "ml": "ML0375",
+      "gene": "alr",
+      "published_score": 60.86,
+      "new_score": 44.48,
+      "rank": 186,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1806",
+      "gene": "inhA",
+      "published_score": 60.65,
+      "new_score": 44.19,
+      "rank": 193,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML2069",
+      "gene": "glcB",
+      "published_score": 60.62,
+      "new_score": 44.14,
+      "rank": 195,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML0231",
+      "gene": "panD",
+      "published_score": 59.64,
+      "new_score": 42.76,
+      "rank": 246,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1322",
+      "gene": "prcB",
+      "published_score": 59.24,
+      "new_score": 42.19,
+      "rank": 265,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML0104",
+      "gene": "embB",
+      "published_score": 59.05,
+      "new_score": 41.91,
+      "rank": 275,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML0006",
+      "gene": "gyrA",
+      "published_score": 58.55,
+      "new_score": 41.21,
+      "rank": 303,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1328",
+      "gene": "pafA",
+      "published_score": 58.13,
+      "new_score": 40.61,
+      "rank": 323,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1880",
+      "gene": "rpsL",
+      "published_score": 57.83,
+      "new_score": 40.18,
+      "rank": 341,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1985",
+      "gene": "aceA",
+      "published_score": 57.01,
+      "new_score": 39.02,
+      "rank": 366,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML2620",
+      "gene": "mmpL3",
+      "published_score": 54.04,
+      "new_score": 34.81,
+      "rank": 497,
+      "tier": "Moderate candidate"
+    },
+    {
+      "ml": "ML1140",
+      "gene": "atpE",
+      "published_score": 46.69,
+      "new_score": 24.38,
+      "rank": 895,
+      "tier": "Exploratory"
+    }
+  ]
+}

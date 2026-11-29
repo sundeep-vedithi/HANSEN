@@ -105,11 +105,28 @@ This identifies the HANSEN source table or associated source file.
 ### `Target Priority Score`
 
 This is the integrated HANSEN prioritisation value between zero and one
-hundred.
+hundred, calculated as
+
+```text
+100 × [(0.4965 × essentiality) + (0.2837 × annotation)
+       + (0.1418 × model quality) + (0.0780 × tractability)]
+```
+
+Essentiality is the Platt-calibrated ProteomeLM-L-*leprae* probability,
+annotation is the functional-annotation score, model quality is the Boltz-2
+mean pLDDT scaled from zero to one, and tractability is
+[(0.30 × size suitability) + (0.25 × enzymatic indicator)] / 0.55. Releases
+before 1.1 used a fifth, binding-site component, which took the value 1.0 for
+every protein and so added a constant 29.5 to every score. It was removed in
+release 1.1 and the remaining weights were rescaled, which leaves the ranking
+and the tiers unchanged.
 
 ### `Target Priority Tier`
 
-This is the HANSEN priority category.
+This is the HANSEN priority category, assigned from the score alone: high
+priority (at least 53.19), strong candidate (at least 44.68), moderate
+candidate (at least 29.08) and exploratory (below 29.08). These hold 50, 125,
+513 and 915 proteins.
 
 ### `Essentiality Score`
 

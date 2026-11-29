@@ -1,0 +1,110 @@
+{
+  "interface_confidence": {
+    "total_oligomer_records": 726,
+    "with_iptm": 559,
+    "without_iptm": 167,
+    "by_construction": {
+      "cofolded": {
+        "records": 586,
+        "with ipTM": 559,
+        "with interface PAE": 559
+      },
+      "superposed": {
+        "records": 140,
+        "with ipTM": 0,
+        "with interface PAE": 0
+      }
+    }
+  },
+  "ligand_placements": {
+    "n_ligand_copies": 4119,
+    "n_models": 660,
+    "n_proteins": 458,
+    "n_distinct_components": 284,
+    "min_distance": {
+      "median": 1.76,
+      "below_1_2A": 1241,
+      "below_2A": 2494,
+      "below_2_5A": 3198,
+      "below_3A": 3672,
+      "between_2_and_4A": 1478,
+      "above_4A": 147,
+      "percent_below_2A": 60.5,
+      "percent_below_2_5A": 77.6
+    },
+    "by_construction": {
+      "cofolded": {
+        "n": 2979,
+        "median": 1.86,
+        "percent_below_2A": 55.0
+      },
+      "superposed": {
+        "n": 1140,
+        "median": 1.63,
+        "percent_below_2A": 75.2
+      }
+    },
+    "most_common_components": [
+      [
+        "SO4",
+        412
+      ],
+      [
+        "GOL",
+        326
+      ],
+      [
+        "MG",
+        268
+      ],
+      [
+        "CDL",
+        194
+      ],
+      [
+        "EDO",
+        188
+      ],
+      [
+        "ZN",
+        168
+      ],
+      [
+        "CL",
+        155
+      ],
+      [
+        "9YF",
+        96
+      ],
+      [
+        "IOD",
+        87
+      ],
+      [
+        "PO4",
+        83
+      ],
+      [
+        "FMT",
+        83
+      ],
+      [
+        "CU",
+        74
+      ],
+      [
+        "MQ9",
+        72
+      ],
+      [
+        "MN",
+        66
+      ],
+      [
+        "ACT",
+        64
+      ]
+    ]
+  }
+}

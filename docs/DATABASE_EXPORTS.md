@@ -62,8 +62,9 @@ threshold are retained.
 
 ### S6 Target Priority
 
-All proteins are ordered by the recorded HANSEN Target Priority Score. The
-export retains the component measurements, priority category, ProteomeLM
+All proteins are ordered by the recorded HANSEN Target Priority Score, the
+four-component score defined in `docs/DATA_DICTIONARY.md`. The export retains
+the component measurements, priority category, ProteomeLM
 essentiality estimate, model quality values, pocket measurements, DiscoTope
 measurements, structure methods and assembly classes.
 

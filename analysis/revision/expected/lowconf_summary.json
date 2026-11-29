@@ -1,0 +1,119 @@
+{
+  "n_proteins": 1603,
+  "classification_counts": {
+    "internal low-confidence segment": 151,
+    "confident throughout": 786,
+    "extensively low confidence": 150,
+    "terminal low-confidence segment only": 356,
+    "scattered low confidence": 160
+  },
+  "frac_low_median": 0.0867579908675799,
+  "frac_low_mean": 0.17519560440581258,
+  "n_proteins_frac_low_above_0.1": 723,
+  "n_proteins_frac_low_above_0.25": 355,
+  "n_proteins_frac_low_above_0.5": 148,
+  "n_proteins_frac_low_above_0.75": 79,
+  "n_with_internal_segment": 181,
+  "n_with_terminal_segment": 586,
+  "classification_by_tier": {
+    "Exploratory": {
+      "internal low-confidence segment": 90,
+      "extensively low confidence": 149,
+      "confident throughout": 317,
+      "terminal low-confidence segment only": 232,
+      "scattered low confidence": 127
+    },
+    "Moderate candidate": {
+      "confident throughout": 340,
+      "internal low-confidence segment": 47,
+      "terminal low-confidence segment only": 95,
+      "scattered low confidence": 30,
+      "extensively low confidence": 1
+    },
+    "High-priority": {
+      "internal low-confidence segment": 6,
+      "confident throughout": 32,
+      "terminal low-confidence segment only": 11,
+      "scattered low confidence": 1
+    },
+    "Strong candidate": {
+      "internal low-confidence segment": 8,
+      "confident throughout": 97,
+      "scattered low confidence": 2,
+      "terminal low-confidence segment only": 18
+    }
+  },
+  "classification_by_essentiality": {
+    "Non-essential": {
+      "internal low-confidence segment": 116,
+      "confident throughout": 623,
+      "extensively low confidence": 147,
+      "terminal low-confidence segment only": 302,
+      "scattered low confidence": 145
+    },
+    "Essential": {
+      "internal low-confidence segment": 14,
+      "confident throughout": 47,
+      "terminal low-confidence segment only": 24,
+      "scattered low confidence": 3,
+      "extensively low confidence": 2
+    },
+    "Uncertain": {
+      "scattered low confidence": 10,
+      "internal low-confidence segment": 9,
+      "extensively low confidence": 1,
+      "confident throughout": 67,
+      "terminal low-confidence segment only": 14
+    },
+    "Likely essential": {
+      "terminal low-confidence segment only": 16,
+      "confident throughout": 49,
+      "internal low-confidence segment": 12,
+      "scattered low confidence": 2
+    }
+  },
+  "frac_low_by_tier": {
+    "Exploratory": {
+      "n": 915,
+      "mean_frac_low": 0.2541173874738519,
+      "median_frac_low": 0.1501597444089457
+    },
+    "Moderate candidate": {
+      "n": 513,
+      "mean_frac_low": 0.07589358736918562,
+      "median_frac_low": 0.046296296296296294
+    },
+    "High-priority": {
+      "n": 50,
+      "mean_frac_low": 0.056991517021539526,
+      "median_frac_low": 0.0411409509831771
+    },
+    "Strong candidate": {
+      "n": 125,
+      "mean_frac_low": 0.05230526521979149,
+      "median_frac_low": 0.029411764705882353
+    }
+  },
+  "frac_low_by_essentiality": {
+    "Non-essential": {
+      "n": 1333,
+      "mean_frac_low": 0.1920878997766789,
+      "median_frac_low": 0.09444444444444444
+    },
+    "Essential": {
+      "n": 90,
+      "mean_frac_low": 0.10809896390192612,
+      "median_frac_low": 0.07036174402250352
+    },
+    "Uncertain": {
+      "n": 101,
+      "mean_frac_low": 0.08031854125087513,
+      "median_frac_low": 0.039525691699604744
+    },
+    "Likely essential": {
+      "n": 79,
+      "mean_frac_low": 0.0879025828188979,
+      "median_frac_low": 0.05128205128205128
+    }
+  }
+}

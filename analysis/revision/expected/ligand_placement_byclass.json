@@ -1,0 +1,68 @@
+{
+  "organic ligand": {
+    "n": 2442,
+    "n_host": 2417,
+    "host_median": 1.77,
+    "host_pct_below_2_2": 70.6,
+    "host_pct_below_3_0": 93.6,
+    "host_n_below_2_2": 1707,
+    "any_median": 1.62,
+    "any_pct_below_2_2": 72.8,
+    "by_construction": {
+      "cofolded": {
+        "n": 1580,
+        "median": 1.72,
+        "pct_below_2_2": 64.3
+      },
+      "superposed": {
+        "n": 837,
+        "median": 1.8,
+        "pct_below_2_2": 82.6
+      }
+    }
+  },
+  "metal or monatomic ion": {
+    "n": 1114,
+    "n_host": 1048,
+    "host_median": 1.95,
+    "host_pct_below_2_2": 62.6,
+    "host_pct_below_3_0": 85.5,
+    "host_n_below_2_2": 656,
+    "any_median": 1.98,
+    "any_pct_below_2_2": 59.9,
+    "by_construction": {
+      "cofolded": {
+        "n": 845,
+        "median": 1.98,
+        "pct_below_2_2": 60.7
+      },
+      "superposed": {
+        "n": 203,
+        "median": 1.79,
+        "pct_below_2_2": 70.4
+      }
+    }
+  },
+  "small inorganic ion": {
+    "n": 563,
+    "n_host": 556,
+    "host_median": 1.71,
+    "host_pct_below_2_2": 63.7,
+    "host_pct_below_3_0": 87.2,
+    "host_n_below_2_2": 354,
+    "any_median": 1.69,
+    "any_pct_below_2_2": 63.9,
+    "by_construction": {
+      "cofolded": {
+        "n": 473,
+        "median": 1.82,
+        "pct_below_2_2": 59.8
+      },
+      "superposed": {
+        "n": 83,
+        "median": 1.24,
+        "pct_below_2_2": 85.5
+      }
+    }
+  }
+}

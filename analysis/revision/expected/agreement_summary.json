@@ -1,0 +1,74 @@
+{
+  "n_proteins": 1599,
+  "n_pairs": 9582,
+  "best": {
+    "median": 0.9415,
+    "frac_ge_0_5": 0.9287,
+    "n_below_0_5": 114
+  },
+  "median_pair": {
+    "median": 0.8928,
+    "frac_ge_0_5": 0.8849,
+    "n_below_0_5": 184
+  },
+  "lowest_pair": {
+    "median": 0.8633,
+    "frac_ge_0_5": 0.8493,
+    "n_below_0_5": 241
+  },
+  "n_flag_changes_best_to_lowest": 127,
+  "mean_tm_by_method_pair": {
+    "af3 vs boltz": {
+      "n": 1599,
+      "mean": 0.8023,
+      "median": 0.902
+    },
+    "af3 vs boltz2": {
+      "n": 1599,
+      "mean": 0.7971,
+      "median": 0.8948
+    },
+    "af3 vs chai": {
+      "n": 1595,
+      "mean": 0.8123,
+      "median": 0.9069
+    },
+    "boltz vs boltz2": {
+      "n": 1599,
+      "mean": 0.8302,
+      "median": 0.9164
+    },
+    "boltz vs chai": {
+      "n": 1595,
+      "mean": 0.8029,
+      "median": 0.8955
+    },
+    "boltz2 vs chai": {
+      "n": 1595,
+      "mean": 0.7968,
+      "median": 0.891
+    }
+  },
+  "lowest_pair_by_tier": {
+    "Exploratory": {
+      "n": 911,
+      "median": 0.7446,
+      "frac_ge_0_5": 0.7541
+    },
+    "Moderate candidate": {
+      "n": 513,
+      "median": 0.9319,
+      "frac_ge_0_5": 0.9747
+    },
+    "High-priority": {
+      "n": 50,
+      "median": 0.9496,
+      "frac_ge_0_5": 0.98
+    },
+    "Strong candidate": {
+      "n": 125,
+      "median": 0.9508,
+      "frac_ge_0_5": 0.976
+    }
+  }
+}

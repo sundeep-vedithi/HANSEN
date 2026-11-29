@@ -1,0 +1,1583 @@
+{
+  "n_ligand_sites": 685,
+  "n_ligand_copies_before_deduplication": 2744,
+  "n_proteins": 303,
+  "n_templates": 280,
+  "skipped": {
+    "site lies on a partner chain": 314,
+    "poor superposition": 846,
+    "no template cif": 158,
+    "no chain matches this protein": 19,
+    "template has no ligand": 12,
+    "ligand contacts no chain": 31,
+    "no pockets": 1
+  },
+  "all sites": {
+    "n_sites": 685,
+    "n_proteins": 303,
+    "fpocket_top1_DCC<=4A": {
+      "n": 685,
+      "success": 60,
+      "rate": 0.088,
+      "median": 21.45
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 685,
+      "success": 93,
+      "rate": 0.136,
+      "median": 19.74
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 685,
+      "success": 110,
+      "rate": 0.161,
+      "median": 13.53
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 685,
+      "success": 168,
+      "rate": 0.245,
+      "median": 11.77
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 685,
+      "success": 143,
+      "rate": 0.209,
+      "median": 10.93
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 685,
+      "success": 211,
+      "rate": 0.308,
+      "median": 9.0
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 685,
+      "success": 179,
+      "rate": 0.261,
+      "median": 8.01
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 685,
+      "success": 259,
+      "rate": 0.378,
+      "median": 6.4
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 685,
+      "success": 264,
+      "rate": 0.385,
+      "median_best_dcc": 5.15,
+      "median_rank_of_hit": 5.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 685,
+      "success": 46,
+      "rate": 0.067,
+      "median": 21.78
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 685,
+      "success": 86,
+      "rate": 0.126,
+      "median": 19.74
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 685,
+      "success": 88,
+      "rate": 0.128,
+      "median": 13.92
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 685,
+      "success": 152,
+      "rate": 0.222,
+      "median": 12.44
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 685,
+      "success": 116,
+      "rate": 0.169,
+      "median": 11.15
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 685,
+      "success": 188,
+      "rate": 0.274,
+      "median": 9.76
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 685,
+      "success": 166,
+      "rate": 0.242,
+      "median": 7.87
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 685,
+      "success": 250,
+      "rate": 0.365,
+      "median": 6.33
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 685,
+      "success": 264,
+      "rate": 0.385,
+      "median_best_dcc": 5.15,
+      "median_rank_of_hit": 7.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 668,
+      "success": 110,
+      "rate": 0.165,
+      "median": 14.39
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 668,
+      "success": 188,
+      "rate": 0.281,
+      "median": 12.62
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 668,
+      "success": 155,
+      "rate": 0.232,
+      "median": 8.29
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 668,
+      "success": 247,
+      "rate": 0.37,
+      "median": 6.7
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 668,
+      "success": 168,
+      "rate": 0.251,
+      "median": 7.54
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 668,
+      "success": 265,
+      "rate": 0.397,
+      "median": 5.9
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 668,
+      "success": 179,
+      "rate": 0.268,
+      "median": 7.03
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 668,
+      "success": 281,
+      "rate": 0.421,
+      "median": 5.33
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 668,
+      "success": 180,
+      "rate": 0.269,
+      "median_best_dcc": 7.0,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 685,
+      "success": 109,
+      "rate": 0.159,
+      "median": 16.69
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 685,
+      "success": 173,
+      "rate": 0.253,
+      "median": 14.76
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 685,
+      "success": 161,
+      "rate": 0.235,
+      "median": 9.39
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 685,
+      "success": 237,
+      "rate": 0.346,
+      "median": 7.35
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 685,
+      "success": 182,
+      "rate": 0.266,
+      "median": 7.42
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 685,
+      "success": 268,
+      "rate": 0.391,
+      "median": 5.76
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 685,
+      "success": 224,
+      "rate": 0.327,
+      "median": 6.06
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 685,
+      "success": 316,
+      "rate": 0.461,
+      "median": 4.47
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 685,
+      "success": 302,
+      "rate": 0.441,
+      "median_best_dcc": 4.42,
+      "median_rank_of_hit": 3.0
+    }
+  },
+  "biological ligands": {
+    "n_sites": 247,
+    "n_proteins": 177,
+    "fpocket_top1_DCC<=4A": {
+      "n": 247,
+      "success": 37,
+      "rate": 0.15,
+      "median": 19.88
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 247,
+      "success": 62,
+      "rate": 0.251,
+      "median": 16.49
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 247,
+      "success": 61,
+      "rate": 0.247,
+      "median": 11.28
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 247,
+      "success": 106,
+      "rate": 0.429,
+      "median": 6.96
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 247,
+      "success": 75,
+      "rate": 0.304,
+      "median": 7.8
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 247,
+      "success": 129,
+      "rate": 0.522,
+      "median": 3.52
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 247,
+      "success": 83,
+      "rate": 0.336,
+      "median": 6.3
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 247,
+      "success": 147,
+      "rate": 0.595,
+      "median": 2.53
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 247,
+      "success": 110,
+      "rate": 0.445,
+      "median_best_dcc": 4.37,
+      "median_rank_of_hit": 2.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 247,
+      "success": 35,
+      "rate": 0.142,
+      "median": 18.36
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 247,
+      "success": 69,
+      "rate": 0.279,
+      "median": 14.03
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 247,
+      "success": 56,
+      "rate": 0.227,
+      "median": 9.91
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 247,
+      "success": 111,
+      "rate": 0.449,
+      "median": 5.9
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 247,
+      "success": 71,
+      "rate": 0.287,
+      "median": 7.55
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 247,
+      "success": 130,
+      "rate": 0.526,
+      "median": 3.2
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 247,
+      "success": 90,
+      "rate": 0.364,
+      "median": 5.33
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 247,
+      "success": 156,
+      "rate": 0.632,
+      "median": 2.39
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 247,
+      "success": 110,
+      "rate": 0.445,
+      "median_best_dcc": 4.37,
+      "median_rank_of_hit": 3.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 242,
+      "success": 66,
+      "rate": 0.273,
+      "median": 7.54
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 242,
+      "success": 127,
+      "rate": 0.525,
+      "median": 3.71
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 242,
+      "success": 89,
+      "rate": 0.368,
+      "median": 5.13
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 242,
+      "success": 161,
+      "rate": 0.665,
+      "median": 2.03
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 242,
+      "success": 93,
+      "rate": 0.384,
+      "median": 4.97
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 242,
+      "success": 169,
+      "rate": 0.698,
+      "median": 1.92
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 242,
+      "success": 98,
+      "rate": 0.405,
+      "median": 4.72
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 242,
+      "success": 177,
+      "rate": 0.731,
+      "median": 1.79
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 242,
+      "success": 99,
+      "rate": 0.409,
+      "median_best_dcc": 4.69,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 247,
+      "success": 69,
+      "rate": 0.279,
+      "median": 9.13
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 247,
+      "success": 119,
+      "rate": 0.482,
+      "median": 4.47
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 247,
+      "success": 93,
+      "rate": 0.377,
+      "median": 5.61
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 247,
+      "success": 153,
+      "rate": 0.619,
+      "median": 2.26
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 247,
+      "success": 99,
+      "rate": 0.401,
+      "median": 5.03
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 247,
+      "success": 167,
+      "rate": 0.676,
+      "median": 1.93
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 247,
+      "success": 112,
+      "rate": 0.453,
+      "median": 4.16
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 247,
+      "success": 185,
+      "rate": 0.749,
+      "median": 1.73
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 247,
+      "success": 131,
+      "rate": 0.53,
+      "median_best_dcc": 3.72,
+      "median_rank_of_hit": 1.0
+    }
+  },
+  "metals and inorganic cofactors": {
+    "n_sites": 170,
+    "n_proteins": 147,
+    "fpocket_top1_DCC<=4A": {
+      "n": 170,
+      "success": 8,
+      "rate": 0.047,
+      "median": 21.95
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 170,
+      "success": 8,
+      "rate": 0.047,
+      "median": 21.95
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 170,
+      "success": 14,
+      "rate": 0.082,
+      "median": 14.11
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 170,
+      "success": 14,
+      "rate": 0.082,
+      "median": 13.95
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 170,
+      "success": 21,
+      "rate": 0.124,
+      "median": 11.71
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 170,
+      "success": 21,
+      "rate": 0.124,
+      "median": 11.61
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 170,
+      "success": 26,
+      "rate": 0.153,
+      "median": 8.79
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 170,
+      "success": 26,
+      "rate": 0.153,
+      "median": 8.79
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 170,
+      "success": 39,
+      "rate": 0.229,
+      "median_best_dcc": 6.37,
+      "median_rank_of_hit": 5.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 170,
+      "success": 5,
+      "rate": 0.029,
+      "median": 23.01
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 170,
+      "success": 5,
+      "rate": 0.029,
+      "median": 23.01
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 170,
+      "success": 9,
+      "rate": 0.053,
+      "median": 14.05
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 170,
+      "success": 9,
+      "rate": 0.053,
+      "median": 13.94
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 170,
+      "success": 13,
+      "rate": 0.076,
+      "median": 12.51
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 170,
+      "success": 13,
+      "rate": 0.076,
+      "median": 12.42
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 170,
+      "success": 23,
+      "rate": 0.135,
+      "median": 9.54
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 170,
+      "success": 23,
+      "rate": 0.135,
+      "median": 9.5
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 170,
+      "success": 39,
+      "rate": 0.229,
+      "median_best_dcc": 6.37,
+      "median_rank_of_hit": 9.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 167,
+      "success": 20,
+      "rate": 0.12,
+      "median": 16.04
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 167,
+      "success": 20,
+      "rate": 0.12,
+      "median": 14.59
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 167,
+      "success": 30,
+      "rate": 0.18,
+      "median": 9.18
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 167,
+      "success": 30,
+      "rate": 0.18,
+      "median": 9.18
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 167,
+      "success": 34,
+      "rate": 0.204,
+      "median": 8.23
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 167,
+      "success": 34,
+      "rate": 0.204,
+      "median": 8.23
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 167,
+      "success": 36,
+      "rate": 0.216,
+      "median": 7.85
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 167,
+      "success": 36,
+      "rate": 0.216,
+      "median": 7.85
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 167,
+      "success": 36,
+      "rate": 0.216,
+      "median_best_dcc": 7.8,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 170,
+      "success": 18,
+      "rate": 0.106,
+      "median": 16.98
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 170,
+      "success": 18,
+      "rate": 0.106,
+      "median": 16.88
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 170,
+      "success": 24,
+      "rate": 0.141,
+      "median": 10.87
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 170,
+      "success": 24,
+      "rate": 0.141,
+      "median": 10.63
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 170,
+      "success": 30,
+      "rate": 0.176,
+      "median": 7.71
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 170,
+      "success": 30,
+      "rate": 0.176,
+      "median": 7.71
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 170,
+      "success": 35,
+      "rate": 0.206,
+      "median": 7.14
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 170,
+      "success": 35,
+      "rate": 0.206,
+      "median": 7.06
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 170,
+      "success": 47,
+      "rate": 0.276,
+      "median_best_dcc": 5.61,
+      "median_rank_of_hit": 3.0
+    }
+  },
+  "crystallisation additives": {
+    "n_sites": 268,
+    "n_proteins": 177,
+    "fpocket_top1_DCC<=4A": {
+      "n": 268,
+      "success": 15,
+      "rate": 0.056,
+      "median": 22.21
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 268,
+      "success": 23,
+      "rate": 0.086,
+      "median": 21.09
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 268,
+      "success": 35,
+      "rate": 0.131,
+      "median": 14.77
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 268,
+      "success": 48,
+      "rate": 0.179,
+      "median": 13.68
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 268,
+      "success": 47,
+      "rate": 0.175,
+      "median": 12.54
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 268,
+      "success": 61,
+      "rate": 0.228,
+      "median": 11.19
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 268,
+      "success": 70,
+      "rate": 0.261,
+      "median": 8.6
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 268,
+      "success": 86,
+      "rate": 0.321,
+      "median": 7.58
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 268,
+      "success": 115,
+      "rate": 0.429,
+      "median_best_dcc": 4.83,
+      "median_rank_of_hit": 7.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 268,
+      "success": 6,
+      "rate": 0.022,
+      "median": 23.42
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 268,
+      "success": 12,
+      "rate": 0.045,
+      "median": 22.61
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 268,
+      "success": 23,
+      "rate": 0.086,
+      "median": 15.74
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 268,
+      "success": 32,
+      "rate": 0.119,
+      "median": 14.92
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 268,
+      "success": 32,
+      "rate": 0.119,
+      "median": 13.24
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 268,
+      "success": 45,
+      "rate": 0.168,
+      "median": 11.91
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 268,
+      "success": 53,
+      "rate": 0.198,
+      "median": 8.57
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 268,
+      "success": 71,
+      "rate": 0.265,
+      "median": 7.59
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 268,
+      "success": 115,
+      "rate": 0.429,
+      "median_best_dcc": 4.83,
+      "median_rank_of_hit": 11.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 259,
+      "success": 24,
+      "rate": 0.093,
+      "median": 19.84
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 259,
+      "success": 41,
+      "rate": 0.158,
+      "median": 18.56
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 259,
+      "success": 36,
+      "rate": 0.139,
+      "median": 13.67
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 259,
+      "success": 56,
+      "rate": 0.216,
+      "median": 12.41
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 259,
+      "success": 41,
+      "rate": 0.158,
+      "median": 12.94
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 259,
+      "success": 62,
+      "rate": 0.239,
+      "median": 12.01
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 259,
+      "success": 45,
+      "rate": 0.174,
+      "median": 12.43
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 259,
+      "success": 68,
+      "rate": 0.263,
+      "median": 11.12
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 259,
+      "success": 45,
+      "rate": 0.174,
+      "median_best_dcc": 12.43,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 268,
+      "success": 22,
+      "rate": 0.082,
+      "median": 20.04
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 268,
+      "success": 36,
+      "rate": 0.134,
+      "median": 19.26
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 268,
+      "success": 44,
+      "rate": 0.164,
+      "median": 13.61
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 268,
+      "success": 60,
+      "rate": 0.224,
+      "median": 12.42
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 268,
+      "success": 53,
+      "rate": 0.198,
+      "median": 11.45
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 268,
+      "success": 71,
+      "rate": 0.265,
+      "median": 9.47
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 268,
+      "success": 77,
+      "rate": 0.287,
+      "median": 7.3
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 268,
+      "success": 96,
+      "rate": 0.358,
+      "median": 5.98
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 268,
+      "success": 124,
+      "rate": 0.463,
+      "median_best_dcc": 4.25,
+      "median_rank_of_hit": 7.0
+    }
+  },
+  "biological ligands, single chain site": {
+    "n_sites": 142,
+    "n_proteins": 107,
+    "fpocket_top1_DCC<=4A": {
+      "n": 142,
+      "success": 28,
+      "rate": 0.197,
+      "median": 16.73
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 142,
+      "success": 41,
+      "rate": 0.289,
+      "median": 13.04
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 142,
+      "success": 49,
+      "rate": 0.345,
+      "median": 7.95
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 142,
+      "success": 73,
+      "rate": 0.514,
+      "median": 3.42
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 142,
+      "success": 58,
+      "rate": 0.408,
+      "median": 5.3
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 142,
+      "success": 88,
+      "rate": 0.62,
+      "median": 2.29
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 142,
+      "success": 62,
+      "rate": 0.437,
+      "median": 4.84
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 142,
+      "success": 97,
+      "rate": 0.683,
+      "median": 2.0
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 142,
+      "success": 78,
+      "rate": 0.549,
+      "median_best_dcc": 3.71,
+      "median_rank_of_hit": 2.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 142,
+      "success": 26,
+      "rate": 0.183,
+      "median": 16.35
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 142,
+      "success": 45,
+      "rate": 0.317,
+      "median": 13.39
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 142,
+      "success": 40,
+      "rate": 0.282,
+      "median": 7.84
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 142,
+      "success": 74,
+      "rate": 0.521,
+      "median": 3.26
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 142,
+      "success": 53,
+      "rate": 0.373,
+      "median": 5.55
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 142,
+      "success": 88,
+      "rate": 0.62,
+      "median": 2.46
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 142,
+      "success": 65,
+      "rate": 0.458,
+      "median": 4.29
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 142,
+      "success": 104,
+      "rate": 0.732,
+      "median": 2.06
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 142,
+      "success": 78,
+      "rate": 0.549,
+      "median_best_dcc": 3.71,
+      "median_rank_of_hit": 3.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 142,
+      "success": 47,
+      "rate": 0.331,
+      "median": 6.12
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 142,
+      "success": 82,
+      "rate": 0.577,
+      "median": 2.43
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 142,
+      "success": 63,
+      "rate": 0.444,
+      "median": 4.46
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 142,
+      "success": 104,
+      "rate": 0.732,
+      "median": 1.7
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 142,
+      "success": 66,
+      "rate": 0.465,
+      "median": 4.15
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 142,
+      "success": 107,
+      "rate": 0.754,
+      "median": 1.63
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 142,
+      "success": 68,
+      "rate": 0.479,
+      "median": 4.05
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 142,
+      "success": 110,
+      "rate": 0.775,
+      "median": 1.62
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 142,
+      "success": 69,
+      "rate": 0.486,
+      "median_best_dcc": 4.03,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 142,
+      "success": 49,
+      "rate": 0.345,
+      "median": 6.71
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 142,
+      "success": 77,
+      "rate": 0.542,
+      "median": 3.13
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 142,
+      "success": 67,
+      "rate": 0.472,
+      "median": 4.14
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 142,
+      "success": 97,
+      "rate": 0.683,
+      "median": 1.83
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 142,
+      "success": 72,
+      "rate": 0.507,
+      "median": 3.99
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 142,
+      "success": 107,
+      "rate": 0.754,
+      "median": 1.62
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 142,
+      "success": 80,
+      "rate": 0.563,
+      "median": 3.54
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 142,
+      "success": 115,
+      "rate": 0.81,
+      "median": 1.55
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 142,
+      "success": 94,
+      "rate": 0.662,
+      "median_best_dcc": 3.23,
+      "median_rank_of_hit": 1.0
+    }
+  },
+  "biological ligands, interface site": {
+    "n_sites": 105,
+    "n_proteins": 86,
+    "fpocket_top1_DCC<=4A": {
+      "n": 105,
+      "success": 9,
+      "rate": 0.086,
+      "median": 24.5
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 105,
+      "success": 21,
+      "rate": 0.2,
+      "median": 19.06
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 105,
+      "success": 12,
+      "rate": 0.114,
+      "median": 13.63
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 105,
+      "success": 33,
+      "rate": 0.314,
+      "median": 9.88
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 105,
+      "success": 17,
+      "rate": 0.162,
+      "median": 11.28
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 105,
+      "success": 41,
+      "rate": 0.39,
+      "median": 7.09
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 105,
+      "success": 21,
+      "rate": 0.2,
+      "median": 8.72
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 105,
+      "success": 50,
+      "rate": 0.476,
+      "median": 4.46
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 105,
+      "success": 32,
+      "rate": 0.305,
+      "median_best_dcc": 5.33,
+      "median_rank_of_hit": 5.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 105,
+      "success": 9,
+      "rate": 0.086,
+      "median": 20.8
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 105,
+      "success": 24,
+      "rate": 0.229,
+      "median": 17.14
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 105,
+      "success": 16,
+      "rate": 0.152,
+      "median": 13.76
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 105,
+      "success": 37,
+      "rate": 0.352,
+      "median": 9.58
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 105,
+      "success": 18,
+      "rate": 0.171,
+      "median": 10.92
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 105,
+      "success": 42,
+      "rate": 0.4,
+      "median": 5.74
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 105,
+      "success": 25,
+      "rate": 0.238,
+      "median": 7.61
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 105,
+      "success": 52,
+      "rate": 0.495,
+      "median": 4.16
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 105,
+      "success": 32,
+      "rate": 0.305,
+      "median_best_dcc": 5.33,
+      "median_rank_of_hit": 3.5
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 100,
+      "success": 19,
+      "rate": 0.19,
+      "median": 13.06
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 100,
+      "success": 45,
+      "rate": 0.45,
+      "median": 6.87
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 100,
+      "success": 26,
+      "rate": 0.26,
+      "median": 7.29
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 100,
+      "success": 57,
+      "rate": 0.57,
+      "median": 2.95
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 100,
+      "success": 27,
+      "rate": 0.27,
+      "median": 6.9
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 100,
+      "success": 62,
+      "rate": 0.62,
+      "median": 2.5
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 100,
+      "success": 30,
+      "rate": 0.3,
+      "median": 6.46
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 100,
+      "success": 67,
+      "rate": 0.67,
+      "median": 2.07
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 100,
+      "success": 30,
+      "rate": 0.3,
+      "median_best_dcc": 6.36,
+      "median_rank_of_hit": 1.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 105,
+      "success": 20,
+      "rate": 0.19,
+      "median": 16.06
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 105,
+      "success": 42,
+      "rate": 0.4,
+      "median": 10.03
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 105,
+      "success": 26,
+      "rate": 0.248,
+      "median": 8.21
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 105,
+      "success": 56,
+      "rate": 0.533,
+      "median": 3.47
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 105,
+      "success": 27,
+      "rate": 0.257,
+      "median": 7.42
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 105,
+      "success": 60,
+      "rate": 0.571,
+      "median": 3.08
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 105,
+      "success": 32,
+      "rate": 0.305,
+      "median": 5.85
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 105,
+      "success": 70,
+      "rate": 0.667,
+      "median": 2.36
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 105,
+      "success": 37,
+      "rate": 0.352,
+      "median_best_dcc": 4.75,
+      "median_rank_of_hit": 1.0
+    }
+  },
+  "biological ligands, template identity >= 0.9": {
+    "n_sites": 38,
+    "n_proteins": 28,
+    "fpocket_top1_DCC<=4A": {
+      "n": 38,
+      "success": 3,
+      "rate": 0.079,
+      "median": 19.68
+    },
+    "fpocket_top1_DCA<=4A": {
+      "n": 38,
+      "success": 12,
+      "rate": 0.316,
+      "median": 15.97
+    },
+    "fpocket_top3_DCC<=4A": {
+      "n": 38,
+      "success": 6,
+      "rate": 0.158,
+      "median": 11.05
+    },
+    "fpocket_top3_DCA<=4A": {
+      "n": 38,
+      "success": 20,
+      "rate": 0.526,
+      "median": 3.55
+    },
+    "fpocket_top5_DCC<=4A": {
+      "n": 38,
+      "success": 6,
+      "rate": 0.158,
+      "median": 9.11
+    },
+    "fpocket_top5_DCA<=4A": {
+      "n": 38,
+      "success": 21,
+      "rate": 0.553,
+      "median": 3.55
+    },
+    "fpocket_top10_DCC<=4A": {
+      "n": 38,
+      "success": 8,
+      "rate": 0.211,
+      "median": 8.71
+    },
+    "fpocket_top10_DCA<=4A": {
+      "n": 38,
+      "success": 23,
+      "rate": 0.605,
+      "median": 3.25
+    },
+    "fpocket_any_rank_DCC<=4A": {
+      "n": 38,
+      "success": 10,
+      "rate": 0.263,
+      "median_best_dcc": 5.58,
+      "median_rank_of_hit": 2.0
+    },
+    "fpocket_druggability_top1_DCC<=4A": {
+      "n": 38,
+      "success": 0,
+      "rate": 0.0,
+      "median": 21.28
+    },
+    "fpocket_druggability_top1_DCA<=4A": {
+      "n": 38,
+      "success": 8,
+      "rate": 0.211,
+      "median": 17.66
+    },
+    "fpocket_druggability_top3_DCC<=4A": {
+      "n": 38,
+      "success": 6,
+      "rate": 0.158,
+      "median": 12.56
+    },
+    "fpocket_druggability_top3_DCA<=4A": {
+      "n": 38,
+      "success": 18,
+      "rate": 0.474,
+      "median": 6.97
+    },
+    "fpocket_druggability_top5_DCC<=4A": {
+      "n": 38,
+      "success": 7,
+      "rate": 0.184,
+      "median": 8.37
+    },
+    "fpocket_druggability_top5_DCA<=4A": {
+      "n": 38,
+      "success": 20,
+      "rate": 0.526,
+      "median": 3.31
+    },
+    "fpocket_druggability_top10_DCC<=4A": {
+      "n": 38,
+      "success": 9,
+      "rate": 0.237,
+      "median": 6.61
+    },
+    "fpocket_druggability_top10_DCA<=4A": {
+      "n": 38,
+      "success": 24,
+      "rate": 0.632,
+      "median": 2.67
+    },
+    "fpocket_druggability_any_rank_DCC<=4A": {
+      "n": 38,
+      "success": 10,
+      "rate": 0.263,
+      "median_best_dcc": 5.58,
+      "median_rank_of_hit": 3.0
+    },
+    "p2rank_top1_DCC<=4A": {
+      "n": 36,
+      "success": 5,
+      "rate": 0.139,
+      "median": 8.82
+    },
+    "p2rank_top1_DCA<=4A": {
+      "n": 36,
+      "success": 16,
+      "rate": 0.444,
+      "median": 4.29
+    },
+    "p2rank_top3_DCC<=4A": {
+      "n": 36,
+      "success": 9,
+      "rate": 0.25,
+      "median": 6.44
+    },
+    "p2rank_top3_DCA<=4A": {
+      "n": 36,
+      "success": 21,
+      "rate": 0.583,
+      "median": 2.69
+    },
+    "p2rank_top5_DCC<=4A": {
+      "n": 36,
+      "success": 10,
+      "rate": 0.278,
+      "median": 6.44
+    },
+    "p2rank_top5_DCA<=4A": {
+      "n": 36,
+      "success": 23,
+      "rate": 0.639,
+      "median": 1.91
+    },
+    "p2rank_top10_DCC<=4A": {
+      "n": 36,
+      "success": 11,
+      "rate": 0.306,
+      "median": 5.47
+    },
+    "p2rank_top10_DCA<=4A": {
+      "n": 36,
+      "success": 25,
+      "rate": 0.694,
+      "median": 1.67
+    },
+    "p2rank_any_rank_DCC<=4A": {
+      "n": 36,
+      "success": 11,
+      "rate": 0.306,
+      "median_best_dcc": 5.11,
+      "median_rank_of_hit": 2.0
+    },
+    "consensus_top1_DCC<=4A": {
+      "n": 38,
+      "success": 6,
+      "rate": 0.158,
+      "median": 12.18
+    },
+    "consensus_top1_DCA<=4A": {
+      "n": 38,
+      "success": 15,
+      "rate": 0.395,
+      "median": 7.96
+    },
+    "consensus_top3_DCC<=4A": {
+      "n": 38,
+      "success": 9,
+      "rate": 0.237,
+      "median": 7.2
+    },
+    "consensus_top3_DCA<=4A": {
+      "n": 38,
+      "success": 22,
+      "rate": 0.579,
+      "median": 3.41
+    },
+    "consensus_top5_DCC<=4A": {
+      "n": 38,
+      "success": 9,
+      "rate": 0.237,
+      "median": 7.11
+    },
+    "consensus_top5_DCA<=4A": {
+      "n": 38,
+      "success": 23,
+      "rate": 0.605,
+      "median": 3.01
+    },
+    "consensus_top10_DCC<=4A": {
+      "n": 38,
+      "success": 13,
+      "rate": 0.342,
+      "median": 5.92
+    },
+    "consensus_top10_DCA<=4A": {
+      "n": 38,
+      "success": 27,
+      "rate": 0.711,
+      "median": 1.83
+    },
+    "consensus_any_rank_DCC<=4A": {
+      "n": 38,
+      "success": 16,
+      "rate": 0.421,
+      "median_best_dcc": 4.67,
+      "median_rank_of_hit": 2.0
+    }
+  }
+}

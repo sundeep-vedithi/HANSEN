@@ -1,15 +1,15 @@
 {
   "snapshot": {
-    "path": "tmp4jgukrzm.json.gz",
-    "sha256": "e063d358e45bb80e6f124863b83132e4e8f6d43e52e63771a95a4df39cf229c1",
+    "path": "tmp5lw9md9d.json.gz",
+    "sha256": "8bfb6466cde7ceab2717cc756ead739454ff8cea66f63213bc95829d83a150d5",
     "source": {
       "server_root": "/data/new-hansen",
       "database_file": "protein_characteristics.db",
-      "database_sha256": "c8739962136a69e47bdc0947131e0047043210a12bb1b6ee0088337e1243e3fb",
+      "database_sha256": "e51edb6d3389a5067ad4f82601899a2f3df568357578a10039f201524ac8a6f7",
       "statistics_cache_file": "static/statistics_cache/hansen_statistics_advanced_v4.json",
-      "statistics_cache_sha256": "5c214603e08dcf271e696975ca99cceae60754947f5c565759eff797099879e3",
+      "statistics_cache_sha256": "2d002ebaa09b967ee975fdc017273d28e6e52530f5ac3e20f0013749238a9773",
       "statistics_cache_generated_at": 1790227332.910365,
-      "reference_workbook_sha256": "1e31a3753f7fa469bca50e3a4f4b69b03be3e7150d8252e1112fb4c97998f026"
+      "reference_workbook_sha256": "dc3c277a9074e48627443cb3ff6a426c152b75a3f1826bef3e7a6162ae2f69f3"
     }
   },
   "tables": {
@@ -31,27 +31,27 @@
     "S4_Pockets": {
       "file": "S4_Pockets.tsv",
       "rows": 1603,
-      "sha256": "b9503e6d7cb44cd4b8af3c9ab78ac850f78b419d8fb636b629c5ac3a73a64fdc"
+      "sha256": "02b078f9e22a87c484e23096488e15165b7fc51b276dac0012a4e16b80c17151"
     },
     "S5_BCell_Epitopes": {
       "file": "S5_BCell_Epitopes.tsv",
       "rows": 1603,
-      "sha256": "867e611864b7bb6f7edb60b263792570df4a2d37f2018876193500ac11ef5f1c"
+      "sha256": "2611e5149705e17cb999914b9665d9ed01d6019666ffdfdeebe70fcdb6c31762"
     },
     "S6_Target_Priority": {
       "file": "S6_Target_Priority.tsv",
       "rows": 1603,
-      "sha256": "82c1b713b9167173e9de633993def230277af4332083768d3897c637b27e0a3c"
+      "sha256": "b1847a048b2c3d7aec4c391bd3c361626524fd472621983cda5f05dd35b3b708"
     },
     "S7_Essentiality": {
       "file": "S7_Essentiality.tsv",
       "rows": 1603,
-      "sha256": "5d3fcf8da048b60b01540a8577490fb31175b1808de7966b2c88aa289ddf2e6c"
+      "sha256": "431079d8f1fd547d27148ac5c0302a9b8abaf8de9c790126ff5c35b1b919d45c"
     },
     "S8_Combined": {
       "file": "S8_Combined.tsv",
       "rows": 1603,
-      "sha256": "662292cb000a6b65ddf77ddeb862418d356da582fe3e21e7c202c086030fc4fc"
+      "sha256": "6b0098b8191521b170d0cb80e817e2c3d7e6b99850790e48064acdcdf1792449"
     }
   }
 }

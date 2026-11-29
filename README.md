@@ -14,8 +14,10 @@ evidence.
 The HANSEN Database is available at
 <https://hansen-leprosy.medschl.cam.ac.uk/>.
 
-This repository contains an archived HANSEN data extract and the Python
-programs required to generate eight tab separated data files. It does not
+This repository contains an archived HANSEN data extract, the Python
+programs required to generate eight tab separated data files, and the scripts
+for the analyses added to the HANSEN article at revision
+([`analysis/revision`](analysis/revision/README.md)). It does not
 contain the web application, protein sequences, structure coordinate files or
 model parameters.
 
@@ -118,7 +120,10 @@ program joins and decodes these files without changing the recorded bytes.
 
 The archive contains protein display information, 7122 model records, 2439
 curated oligomer ligand records and the recorded measurements for 1603
-proteins. It excludes amino acid sequences, structure coordinate files,
+proteins. From release 1.1 the protein measurements carry the four-component
+Target Priority Score defined in
+[`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md). The ranking and the
+tiers are the same as in release 1.0, and only the score values changed. It excludes amino acid sequences, structure coordinate files,
 residue measurements, access credentials, logs, backups and web application
 code. The archive also records the SHA 256 values for the source database, the
 statistics cache and the validation workbook.
@@ -127,6 +132,16 @@ The construction of each export is described in
 [`docs/DATABASE_EXPORTS.md`](docs/DATABASE_EXPORTS.md). Definitions of the
 columns are provided in
 [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md).
+
+## Analyses added at revision
+
+The scripts in [`analysis/revision`](analysis/revision/README.md) reproduce the
+analyses added to the HANSEN article at revision: poorly predicted regions,
+validation of the predicted pockets against template ligands, the
+Target Priority Score benchmark, pairwise agreement among the predictors and
+the distances of the template-derived ligands. They run on the HANSEN data
+archive, which holds every model, confidence, PAE and pocket file that the
+site serves.
 
 ## Use of HANSEN data
 
